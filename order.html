@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Place a custom lip gloss order or send a message to Nara Beauty.">
+  <title>Nara Beauty | Order Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and Navigation Bar -->
+  <header>
+    <h1>Nara Beauty</h1>
+    <p>Sweet lip glosses inspired by desserts</p>
+    <nav>
+      <a href="index.html">Home Page</a>
+      <a href="products.html">Lip Gloss Collection</a>
+      <a href="pricing.html">Prices &amp; Bundles</a>
+      <a href="care.html">Gloss Care &amp; Video</a>
+      <a href="about.html">About Nara Beauty</a>
+      <a href="order.html">Order Form</a>
+    </nav>
+  </header>
+
+  <!-- Main Content Section -->
+  <div class="container">
+    <h2>Place an Order</h2>
+    <p>Fill out the form below to request your favorite Nara Beauty lip gloss flavor!</p>
+
+    <figure>
+      <img src="chocolate.png" alt="Chocolate Cookie lip gloss tube">
+      <figcaption>Order Chocolate Cookie or any of our six sweet flavors below.</figcaption>
+    </figure>
+
+    <!-- Contact and Order Form -->
+    <form action="#" method="post">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="flavor">Choose Your Lip Gloss Flavor:</label>
+      <select id="flavor" name="flavor">
+        <option value="strawberry">Strawberry</option>
+        <option value="cherry">Cherry</option>
+        <option value="vanilla">Vanilla</option>
+        <option value="chocolate">Chocolate Cookie</option>
+        <option value="caramel">Caramel</option>
+        <option value="coconut">Coconut</option>
+        <option value="bundle">Full Bakery Box (All 6)</option>
+      </select>
+
+      <label for="notes">Order Notes or Questions:</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Write any questions or bundle requests here..."></textarea>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Nara Beauty Lip Gloss Shop</p>
+  </footer>
+
+</body>
+</html>
